@@ -1,4 +1,6 @@
-# Current plan is ... (from Mike's email)
+# Current plan is ... 
+
+From Mike's email:
 
 One of the difficulties with short courses is that, well, they are short.  There’s only so much that can be productively communicated in a few days.  Unfortunately without a strong statistical modeling and inference foundation there are not that many analysis topics that can be reasonably self-contained in that time.  Instead most courses default to teaching how to apply a certain tool or technique in a limited context that doesn’t generalize particularly well to actual practice.
 
